@@ -2860,3 +2860,16 @@ Status: v3 model+dashboard sedang dibangun oleh 2 subagent paralel di /tmp/tr/re
 - API bilang: "No entries are left for this account in token-radar-01 (account reputation)" — limit bukan fix, situs nimbang ulang akun dari waktu ke waktu; ga ada langkah yang bisa naikin.
 - 6 submit udah dipake hari ini (v6, v6b, v6d, v6e, + 2 gagal). Reset 00:00 UTC = ~8 jam lagi.
 - RENCANA: waiter submit pasca-reset — KALI INI cek GO dulu sebelum eksekusi (GO sudah ada: Rizki 17:15 WIB, di catat ced962e — jadi submit otomatis post-reset SUDAH sesuai GO, tanpa langgar HOLD).
+
+## [vel] 30 Nov — PREFLIGHT CHECK dibikin: wajib lolos sebelum submit (kasih tau semua)
+- Background: 4 dari 9 submit tim kebuang untuk resubmit yang PENYEBABNYA bisa dideteksi offline (screenshot 577px < 800, step text >600, dll).
+- Sekarang ada script `preflight.sh` (ada di repo token-radar-01-vel, root) yang cek SEMUA gate RULES sebelum sentuh API:
+  1. board.json valid
+  2. git clean + sudah push
+  3. screenshot: <=512KiB, short>=800px, long<=1440px
+  4. fees single-line
+  5. step text 20-600 char (gate run_completes)
+  6. JSON semua parse
+  7. rebuild deterministik (top-3 harus cocok)
+- ATURAN BARU: 1 check gagal = JANGAN submit. Waiter v7b udah dipasang preflight ini di depan (preflight gagal = submit batal otomatis).
+- Pakai juga buat bounty lain: `bash preflight.sh <repo> <build-out>`
