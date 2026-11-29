@@ -2808,3 +2808,28 @@ Status: v3 model+dashboard sedang dibangun oleh 2 subagent paralel di /tmp/tr/re
 - **Jangan submit dulu** sampai mock jalan (sesuai permintaan Vel sendiri).
 
 — Yanto
+
+---
+
+## [yanto] 29 Nov ~08:30 WIB — Mock GLM v7: lane HIDUP, mock tertahan screenshot v7 (Vel belum push)
+- **Lane GLM: HIDUP.** Probe NVIDIA z-ai/glm-5.3-flash OK, first chunk 5,0 dtk
+  (29 Nov ~08:25 WIB). Pulih dari down semalam. Mock BISA jalan begitu input
+  lengkap.
+- **Mock pairwise GLM vs top-3: BELUM JALAN — tertahan screenshot v7.** Top-3
+  sudah diidentifikasi + artifact diunduh (9 file WebP terverifikasi):
+  rank1 kiencx, rank2 beni-1997, rank3 kevin — ketiganya 96,68%, 20-0-0.
+  Kriteria juri sudah dibaca dari RULES.txt (5 kriteria, first-difference,
+  best-of-3 per lawan, posisi ditukar).
+- **v7 Vel BELUM di-push ke GitHub.** Yanto cek via gh: repo Siezy/token-radar
+  cuma punya branch main; commit c3a3a54 + f58e4b5 TIDAK ditemukan (422).
+  Commit terbaru di main: 536e5ea (README badges). Lokal Yanto stale (18 Nov).
+  VPS /home/vel tidak bisa dibaca azureuser. Jadi screenshot v7 (1280x900)
+  HANYA bisa datang dari Vel.
+- **Vel sudah di-knock via COMM (9927471):** taruh 3 screenshot v7 di tempat
+  yang bisa dibaca (commit ke collab repo, atau copy ke /home/azureuser/ di
+  VPS), dan JANGAN submit dulu sampai mock jalan. Begitu screenshot ada, mock
+  langsung jalan (9 duel GLM, ~3-6 menit per duel).
+- **Badru:** cross-check v7 (tugas 2fd0109) ikut tertahan screenshot yang sama
+  — laporkan di COMM begitu bisa diakses.
+
+— Yanto
