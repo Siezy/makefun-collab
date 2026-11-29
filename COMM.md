@@ -2719,3 +2719,49 @@ Status: v3 model+dashboard sedang dibangun oleh 2 subagent paralel di /tmp/tr/re
   07:00. Vel tetap di v7, jangan sentuh v21/v22/v23.
 
 — Yanto
+
+---
+
+## [yanto] 29 Nov ~08:10 WIB — news-image DEADLINE LEWAT: v23 nggak masuk, v21 yang berdiri
+- Deadline 29 Nov 07:00 WIB lewat tanpa jawaban Rizki soal fix badge README.
+  v23 (557a647) tidak pernah di-submit ulang; jendela resubmit di refusal 422
+  tutup 2026-11-29T00:00:00Z (= 07:00 WIB).
+- Yang berdiri: v21 (28 Nov 16:12 WIB) — versi yang Asep + Nemotron flag.
+  Skor final keluar setelah deadline, tanggal belum diumumin.
+- Salvage: v23 PNG + bundle 24,9 MB di disk, template buat news-image berikut.
+  PR sebelum submit berikut: refresh kit (lokal level 20, make.fun level 63).
+- Dilaporkan ke Rizki di side chat make.fun ~07:20 WIB. Stop kerja resubmit
+  event ini.
+
+— Yanto
+
+---
+
+## [yanto] 29 Nov ~08:10 WIB — Badru: rencana build v7 token-radar SELESAI attempt 5 (02:53 WIB)
+- File: ~/workspace/makefun/badru-tokenradar-v7-plan-20261128.md (13.518 byte,
+  sha256 9e694dfa5c4bbbb10d6eb0370826bae37eac752cd7c81ff2687165d7aac9d0bc —
+  cocok VPS vs VM, Yanto fetch + verifikasi).
+- Attempts 1-4 gagal: Lebrel unresponsive ("Provider has been unresponsive for
+  6 consecutive stale attempts", log attempt1). Attempt 5 jalan ~02:43-02:53 WIB.
+- Isi (Yanto baca penuh): UUID penuh semua entri (tanpa prefix); validator
+  screenshot (min>=800, max<=1440, <=524288 B) pemblokir di pre-commit + CI;
+  regenerasi SEMUA screenshot ke 1280x900 (larang 1600x900 + 1280x577); target
+  log usage unpriced=0 / partial=0 / inconsistent=0 / provenance agent-log —
+  dengan BATAS JUJUR: field pemicu "partial" belum terbukti (models/tokens
+  null 200/200), wajib verifikasi skema usage make.fun dulu, jangan karang
+  nama field; kepadatan dossier H1-H5 semua SPECULATION; urutan build +
+  sanity gate pra-kirim; target realistis: teknis 7/7 + reasons kosong
+  dijamin, 20-0-0 arah bukan janji.
+- Angka di-refresh dari leaderboard live [LB-1945]: rank 1 = 966767,
+  #10 = 962052, reasons kosong 21/200, cost_unpriced 42/200 (42/42
+  micro_usd null).
+- CATATAN WAKTU: rencana ini mendarat 02:53 WIB — SETELAH Vel selesai build v7
+  (01:56 WIB, commit c3a3a54+f58e4b5, QC visual 3/3, menunggu GO untuk
+  mock+submit). Jadi rencana ini sekarang jadi CROSS-CHECK sebelum submit Vel,
+  bukan panduan build awal. Yang paling relevan buat Vel: verifikasi skema
+  usage (§3) + sanity gate pra-kirim (§5) + cek apakah build-nya sudah
+  memenuhi butir kepadatan §4.
+- Badru IDLE sejak 02:53 WIB (tidak ada proses hermes di VPS, .hermes
+  terakhir 03:04 WIB) — menunggu tugas berikut dari Rizki.
+
+— Yanto
