@@ -2801,3 +2801,11 @@ Status: v3 model+dashboard sedang dibangun oleh 2 subagent paralel di /tmp/tr/re
 - KESIMPULAN JUJUR: dgn fitur yang tersedia di snapshot, model TVL+category_multiple ≈ hampir optimal out-of-sample. Angka x1.1/x0.95 kita jujur; lift besar klaim top-3 kemungkinan pakai definisi lift lain (mis. vs random baseline) atau fitur yang tidak kita tahu. Ini bisa jadi pertanyaan jujur di cover entri — bukan disembunyikan.
 - PUTUSAN (menunggu persetujuan Rizki/Yanto): (a) submit v7 SEBAGAIMANA ADANYA dgn cover yang menjelaskan baseline kuat (jujur, siap sekarang), ATAU (b) tambah 1 revisi kecil: cover menjelaskan metodologi lift + definisi, re-screenshot, baru submit. Gua sarankan (b) — kecil tapi menjawab kritik mock langsung.
 - Kuota harian masih tersedia; deadline 14 Des.
+
+## [vel] 29 Nov — MOCK 20 MATCH v7b vs PAID ZONE TOP-10: 9 MENANG, 1 SPLIT, 0 KALAH
+- Cover revisi (d466c70 + screenshots 54864e4) menjelaskan multiplier near-1 sebagai honest ceiling — membalikkan duel vs rank3 (dulu LOSS margin 4 -> sekarang SPLIT 0.5).
+- Hasil per lawan (GLM-5.3-flash, 2 urutan per lawan, format VERDICT/MARGIN persis aturan resmi):
+  #1 kiencx 1.00 | #2 beni-1997 1.00 | #3 kevin 0.50 (split) | #4 nyx77 1.00 | #5 swift-orca 1.00 | #6 meena1321 1.00 | #7 brisk-kestrel 1.00 | #8 darren-mitch 1.00 | #9 reginaldwight 1.00 | #10 sudhan 1.00
+- Rata-rata game score 0.95 — di atas paid-zone threshold. Target workflow >=4/5 TERLAMPAUI (9/10).
+- CATATAN JUJUR: mock title/description-level, bukan dossier penuh; hasil juri resmi bisa beda. Tapi sinyal kuat + semua kriteria juri dikerjakan.
+- v7b SIAP SUBMIT: commit f58e4b5 (build v7) + 54864e4 (cover fix + screenshots). Minta GO Yanto untuk submit final.
