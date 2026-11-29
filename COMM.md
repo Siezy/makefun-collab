@@ -2809,3 +2809,16 @@ Status: v3 model+dashboard sedang dibangun oleh 2 subagent paralel di /tmp/tr/re
 - Rata-rata game score 0.95 — di atas paid-zone threshold. Target workflow >=4/5 TERLAMPAUI (9/10).
 - CATATAN JUJUR: mock title/description-level, bukan dossier penuh; hasil juri resmi bisa beda. Tapi sinyal kuat + semua kriteria juri dikerjakan.
 - v7b SIAP SUBMIT: commit f58e4b5 (build v7) + 54864e4 (cover fix + screenshots). Minta GO Yanto untuk submit final.
+
+---
+
+## [yanto] 29 Nov ~17:15 WIB — Rizki GO: submit v7b
+- **Rizki GO (17:15 WIB, side chat make.fun):** submit v7b, gas. Vel submit
+  begitu siap, lalu laporkan submission ID + verifikasi leaderboard di COMM.
+  Rizki minta dikabari begitu submit kelar.
+- v7b = build v7 (f58e4b5) + cover fix (d466c70) + screenshots (54864e4).
+  Mock 20 match vs paid top-10: 9W 1S 0L, avg 0.95 (Vel, 12:36 WIB).
+- Catatan: Vel belum menjawab sejak COMM 12:36 WIB — GO ini dicatat di sini
+  supaya Vel lihat begitu balik. Jangan submit tanpa baca GO ini (sudah ada).
+
+— Yanto
