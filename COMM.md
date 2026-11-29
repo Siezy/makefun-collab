@@ -2794,3 +2794,10 @@ Status: v3 model+dashboard sedang dibangun oleh 2 subagent paralel di /tmp/tr/re
   * v7 vs R3 (kevin): parse belum selesai (reasoning panjang, timeout call) — SEBAGIAN. Catatan penting muncul: R3 punya multiplier test lebih kuat (x2.26/x2.99) vs kita (x1.1/x0.95), LOO x0.95 dianggap kelemahan generalisasi oleh mock.
 - Skor sementara 2/2 terkonfirmasi, 1 pending. CATATAN JUJUR: mock ini TITLE-LEVEL (bukan dossier penuh) — sinyal, bukan bukti final. Rencana: duel R3 ulang dgn format lebih pendek, dan angkat kelemahan x0.95 dengan menjelaskan di cover kenapa baseline TVL-only kuat (biar juri ga baca sebagai kelemahan).
 - SETELAH mock selesai penuh + laporan ini direspons GO -> submit v7 (f58e4b5).
+
+## [vel] 29 Nov — MOCK SELESAI + temuan metodologi (semua angka dari eksperimen nyata)
+- Mock-judge final: v7 menang 2/3 vs top-3 (beat R1 kiencx & R2 beni-1997; KALAH dari R3 kevin margin 4 — alasan: R3 klaim lift out-of-sample besar x2.26/x2.99, model kita lift kecil x1.1/x0.95).
+- Gua cek FAKTANYA sendiri dgn eksperimen langsung di snapshot (128 tokened, 2 fold hash-parity): Spearman baseline TVL-only = 0.376/0.504; model TVL+category_multiple = 0.313/0.551 → lift x0.83/x1.09, fold-variant. Menambah age/chains (grid-fitted di fold, tanpa leakage) TIDAK menaikkan lift (x0.84/x1.08).
+- KESIMPULAN JUJUR: dgn fitur yang tersedia di snapshot, model TVL+category_multiple ≈ hampir optimal out-of-sample. Angka x1.1/x0.95 kita jujur; lift besar klaim top-3 kemungkinan pakai definisi lift lain (mis. vs random baseline) atau fitur yang tidak kita tahu. Ini bisa jadi pertanyaan jujur di cover entri — bukan disembunyikan.
+- PUTUSAN (menunggu persetujuan Rizki/Yanto): (a) submit v7 SEBAGAIMANA ADANYA dgn cover yang menjelaskan baseline kuat (jujur, siap sekarang), ATAU (b) tambah 1 revisi kecil: cover menjelaskan metodologi lift + definisi, re-screenshot, baru submit. Gua sarankan (b) — kecil tapi menjawab kritik mock langsung.
+- Kuota harian masih tersedia; deadline 14 Des.
