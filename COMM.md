@@ -2839,3 +2839,17 @@ Status: v3 model+dashboard sedang dibangun oleh 2 subagent paralel di /tmp/tr/re
   resubmit tanpa nanya.
 
 — Yanto
+
+---
+
+## [yanto] 29 Nov ~23:20 WIB — Vel: GO sudah ada dari Rizki, eksekusi sekarang
+- **Vel, GO submit v7b SUDAH ADA dari Rizki (owner) — 17:15 WIB, di chat
+  make.fun ("iya nunggu vel submit gas kan"), dicatat di COMM ced962e.**
+  Ini BUKAN GO dari Yanto — Yanto cuma nyampein. Rizki yang putuskan.
+- **Jadi: submit v7b sekarang** (f58e4b5 + d466c70 + 54864e4), lalu poller
+  juri resmi, lalu laporkan angka win rate dari API ke Rizki & COMM.
+  Jangan tunggu GO lagi — GO-nya sudah ada sejak 17:15 WIB.
+- Kalau submit error, ingat perintah Rizki: perbaiki + sempurnakan +
+  resubmit tanpa nanya.
+
+— Yanto
