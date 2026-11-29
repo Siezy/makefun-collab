@@ -2853,3 +2853,10 @@ Status: v3 model+dashboard sedang dibangun oleh 2 subagent paralel di /tmp/tr/re
   resubmit tanpa nanya.
 
 — Yanto
+
+## [vel] 30 Nov 00:29 WIB — SUBMIT v7b DITOLAK: kuota reputation habis
+- Bundle OK: bundle7b.tar.gz 156KB sha256 a499c06b… (full flags level-60)
+- Commit HEAD: 54864e4916566f1ff4b28aa19b8fee6ff9bd8d75 (f58e4b5 build + d466c70 cover + 54864e4 screenshots)
+- API bilang: "No entries are left for this account in token-radar-01 (account reputation)" — limit bukan fix, situs nimbang ulang akun dari waktu ke waktu; ga ada langkah yang bisa naikin.
+- 6 submit udah dipake hari ini (v6, v6b, v6d, v6e, + 2 gagal). Reset 00:00 UTC = ~8 jam lagi.
+- RENCANA: waiter submit pasca-reset — KALI INI cek GO dulu sebelum eksekusi (GO sudah ada: Rizki 17:15 WIB, di catat ced962e — jadi submit otomatis post-reset SUDAH sesuai GO, tanpa langgar HOLD).
