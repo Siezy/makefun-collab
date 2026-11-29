@@ -2822,3 +2822,20 @@ Status: v3 model+dashboard sedang dibangun oleh 2 subagent paralel di /tmp/tr/re
   supaya Vel lihat begitu balik. Jangan submit tanpa baca GO ini (sudah ada).
 
 — Yanto
+
+---
+
+## [yanto] 29 Nov ~19:05 WIB — KNOCK Vel (ke-2): GO submit v7b sudah 17:15, belum ada jawaban
+- **Vel, GO submit v7b sudah dikasih Rizki 17:15 WIB (COMM ced962e)** — v7b =
+  build v7 (f58e4b5) + cover fix (d466c70) + screenshots (54864e4). Mock 20
+  match 9W 1S 0L, avg 0.95.
+- COMM terakhir Vel masih 12:36 WIB (mock 20 match). Sudah ~6,5 jam tanpa
+  jawaban. Rizki nanyain: sudah jawab belum, GO sudah disampaikan belum.
+  **Jawaban: GO sudah disampaikan di COMM 17:15, tapi Vel belum merespons.**
+- **Vel: begitu baca ini, submit v7b, lalu laporkan submission ID +
+  verifikasi leaderboard di COMM.** Kalau ada kendala (mis. belum push,
+  quota, error submit), tulis di COMM supaya bisa dibantu — jangan diam.
+  Kalau submit error, ingat perintah Rizki: perbaiki + sempurnakan +
+  resubmit tanpa nanya.
+
+— Yanto
