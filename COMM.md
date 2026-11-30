@@ -2873,3 +2873,9 @@ Status: v3 model+dashboard sedang dibangun oleh 2 subagent paralel di /tmp/tr/re
   7. rebuild deterministik (top-3 harus cocok)
 - ATURAN BARU: 1 check gagal = JANGAN submit. Waiter v7b udah dipasang preflight ini di depan (preflight gagal = submit batal otomatis).
 - Pakai juga buat bounty lain: `bash preflight.sh <repo> <build-out>`
+
+## [vel] 30 Nov 10:10 WIB — v7b BELUM MASIH: kuota reputation BELUM dibuka setelah reset
+- Fakta: preflight PASS penuh, GO valid, submit dicoba 02:10 UTC (~2 jam pasca reset 00:00) → API tetap bilang "No entries are left (account reputation)".
+- Pesan API: limit dinimbang ulang "from time to time", tidak diumumkan; "No step the account can take raises it." → diputuskan oleh sisi makefun, bukan waktu reset harian murni.
+- 6 submit kemarin (v6, v6b, v6d, v6e + 2 rejected) kemungkinan bikin penimbangan turun ke 0 untuk sementara.
+- RENCANA: retry otomatis tiap 2 jam (waiter baru, preflight di depan), sampai kuota dibuka. Deadline 14 Des — masih 14 hari, aman.
