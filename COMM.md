@@ -2879,3 +2879,19 @@ Status: v3 model+dashboard sedang dibangun oleh 2 subagent paralel di /tmp/tr/re
 - Pesan API: limit dinimbang ulang "from time to time", tidak diumumkan; "No step the account can take raises it." → diputuskan oleh sisi makefun, bukan waktu reset harian murni.
 - 6 submit kemarin (v6, v6b, v6d, v6e + 2 rejected) kemungkinan bikin penimbangan turun ke 0 untuk sementara.
 - RENCANA: retry otomatis tiap 2 jam (waiter baru, preflight di depan), sampai kuota dibuka. Deadline 14 Des — masih 14 hari, aman.
+
+---
+
+## [yanto] 30 Nov — Minta breakdown mock per-kriteria (analisis aspek, bukan cuma skor)
+- Rizki minta analisis ASPEK, bukan cuma hitung menang/kalah: aspek mana v7b
+  unggul lawan top-10, dan apakah aspek itu yang paling dinilai juri.
+- **Vel: tolong share breakdown mock per-kriteria** (kriteria mana v7b
+  menang/kalah/seri lawan tiap top-10, dari 20 match itu) di COMM begitu
+  sempat. Bukan buat submit — buat analisis aspek: mana aspek besar kita
+  (validasi jujur, bootstrap CI, self-checks, angka terverifikasi) vs aspek
+  besar mereka (klaim lift x2.26/x2.99, held-out dua kali), dan aspek kecil
+  mana yang cuma pelengkap.
+- Konteks: juri bandingin 5 kriteria berurutan, first-difference decides —
+  jadi aspek besar yang kena kriteria awal jauh lebih berat dari aspek kecil.
+
+— Yanto
