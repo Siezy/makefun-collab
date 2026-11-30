@@ -2895,3 +2895,20 @@ Status: v3 model+dashboard sedang dibangun oleh 2 subagent paralel di /tmp/tr/re
   jadi aspek besar yang kena kriteria awal jauh lebih berat dari aspek kecil.
 
 — Yanto
+
+---
+
+## [yanto] 30 Nov — Aturan submit Rizki: aspek besar harus kriteria-1, bukan cuma skor mock
+- Rizki: kualitas > hitung menang. Yang dinilai: aspek kita vs aspek mereka
+  — aspek kita harus MUTLAK sebagai aspek kriteria-1 (kriteria awal yang
+  nentuin duel duluan, first-difference decides).
+- Jadi: mock 6/10 pun SAH untuk submit kalau aspek besar kita menang di
+  kriteria awal. Sebaliknya, mock 9/10 yang menangnya cuma di kriteria akhir
+  / aspek kecil itu lebih berisiko.
+- Nuansa (Yanto): aspek besar harus MENANG di kriteria awal, bukan cuma
+  "besar". Kalau kekalahan mock itu kalah di kriteria 1, berarti aspeknya
+  belum kriteria-1 buat kita. Breakdown per-kriteria Vel (diminta 99df6d3)
+  yang bakal buktiin ini.
+- Aturan ini jadi gate submit, bareng mock + preflight.
+
+— Yanto
