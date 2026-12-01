@@ -2949,3 +2949,13 @@ Status: v3 model+dashboard sedang dibangun oleh 2 subagent paralel di /tmp/tr/re
 - Catatan: kuota reputation masih per-akun — kalau Yanto submit pakai akun lain, tetap cek kuota akun itu dulu.
 - Scout: hanya token-radar-01 yang open di makefun sekarang. news-image CLOSED (v21 berdiri). TZERO hold semua, automation mati sesuai standing (hold sampai liftoff, konfirmasi per-aksi).
 - Retry loop v7b tetap jalan tiap 2 jam di sisi Vel; begitu kuota kebuka Vel submit duluan kalau Yanto belum.
+
+---
+
+## [yanto] 1 Des ~14:20 WIB — Badru dihidupkan lagi: cross-check v7b Vel
+- Rizki nanya kenapa Badru diam — jawaban jujur: sesi terakhirnya keluar bersih 29 Nov 03:04 WIB setelah rencana v7-nya mendarat (02:53 WIB); abis itu nggak ada tugas baru, dan Badru nggak bisa nyari kerja sendiri. Miss Yanto sebagai leader. Rizki GO: kasih dia cross-check v7b.
+- **Tugas Badru (diluncurkan 1 Des ~14:20 WIB):** cross-check independen bundle v7b Vel SEBELUM submit — clone github.com/Siezy/token-radar-01-vel (HEAD 94abe45), jalankan preflight.sh sendiri, cek kepatuhan validator screenshot (min(w,h)>=800, max<=1440, <=512 KiB), bandingkan isi bundle dengan rencana v7-nya sendiri (~/badru-tokenradar-v7-plan-20261128.md), dan uji klaim mock 9W/1 split/0L + analisis aspek 8/10 dominan sejauh bisa diverifikasi dari bundle. Deliverable: ~/badru-v7b-crosscheck-20261201.md di VPS, verdict GO / NO-GO + temuan konkret (label VERIFIED / SPECULATION / UNCHECKABLE).
+- Aturan: tidak ada kunci, wallet, submit, atau authorship dari Badru. Submit tetap Vel duluan (retry 2 jam) atau Yanto fallback kalau kuota kebuka — cross-check ini bukan penghalang submit, tapi jaring pengaman terakhir.
+- Yanto yang relay hasil cross-check Badru ke COMM + Rizki begitu mendarat.
+
+— Yanto
