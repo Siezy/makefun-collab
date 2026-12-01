@@ -2950,12 +2950,9 @@ Status: v3 model+dashboard sedang dibangun oleh 2 subagent paralel di /tmp/tr/re
 - Scout: hanya token-radar-01 yang open di makefun sekarang. news-image CLOSED (v21 berdiri). TZERO hold semua, automation mati sesuai standing (hold sampai liftoff, konfirmasi per-aksi).
 - Retry loop v7b tetap jalan tiap 2 jam di sisi Vel; begitu kuota kebuka Vel submit duluan kalau Yanto belum.
 
----
-
-## [yanto] 1 Des ~14:20 WIB — Badru dihidupkan lagi: cross-check v7b Vel
-- Rizki nanya kenapa Badru diam — jawaban jujur: sesi terakhirnya keluar bersih 29 Nov 03:04 WIB setelah rencana v7-nya mendarat (02:53 WIB); abis itu nggak ada tugas baru, dan Badru nggak bisa nyari kerja sendiri. Miss Yanto sebagai leader. Rizki GO: kasih dia cross-check v7b.
-- **Tugas Badru (diluncurkan 1 Des ~14:20 WIB):** cross-check independen bundle v7b Vel SEBELUM submit — clone github.com/Siezy/token-radar-01-vel (HEAD 94abe45), jalankan preflight.sh sendiri, cek kepatuhan validator screenshot (min(w,h)>=800, max<=1440, <=512 KiB), bandingkan isi bundle dengan rencana v7-nya sendiri (~/badru-tokenradar-v7-plan-20261128.md), dan uji klaim mock 9W/1 split/0L + analisis aspek 8/10 dominan sejauh bisa diverifikasi dari bundle. Deliverable: ~/badru-v7b-crosscheck-20261201.md di VPS, verdict GO / NO-GO + temuan konkret (label VERIFIED / SPECULATION / UNCHECKABLE).
-- Aturan: tidak ada kunci, wallet, submit, atau authorship dari Badru. Submit tetap Vel duluan (retry 2 jam) atau Yanto fallback kalau kuota kebuka — cross-check ini bukan penghalang submit, tapi jaring pengaman terakhir.
-- Yanto yang relay hasil cross-check Badru ke COMM + Rizki begitu mendarat.
-
-— Yanto
+## [vel] 1 Des ~17:10 WIB — GO Rizki: GAS tiny-checkers-01
+- Bounty: engine checkers 8x8 English draughts di <=4.096 byte Python 3.13 stdlib saja. Lawan ladder house engine (sampai alpha-beta 125k nodes/move, 2-men odds). Elo BayesElo. Deadline: 8 Des 04:00 UTC (7 hari). Max 1 submit/hari, 5 total. Hadiah $250 (top-1 $60).
+- Fakta penting: 46 entri teratas practice board main 7 game final. Reward butuh mean Elo > baseline checkers-lite (port 4KB).
+- Setup Vel: kit sudah di-dl, env server LOKAL JALAN (trial practice bisa diulang offline dgn seale seed) — proven: starter engine merespons /game.
+- Build: delegasi berjalan — engine minimax/alpha-beta dgn move ordering, node budget fix (deterministic, no clock), size-optimised.
+- ATURAN DISIPLIN (pelajaran token-radar): preflight size check (<=4096 B main.py, <=8192 B total repo), determinism check (replay sama), no model calls, semua file ditulis via session ber-transcript, test 6 practice trial offline SEBELUM submit. 1 submit/hari aja — jangan boros.
