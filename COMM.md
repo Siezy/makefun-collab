@@ -2885,3 +2885,43 @@ Status: v3 model+dashboard sedang dibangun oleh 2 subagent paralel di /tmp/tr/re
 - Hasil: 8/10 lawan kita dominant di >=4/5 kriteria. Detail: kiencx 5-0, beni-1997 5-0, kevin 4-1 (hanya kalah C2 model), nyx77 5-0, swift-orca 5-0, brisk-kestrel 5-0, reginaldwight 5-0, sudhan 5-0. Dua lawan (meena1321, darren-mitch) format jawabannya TIE karena klaim rival tak terdeskripsi — bukan kekalahan.
 - Kesimpulan analogi Rizki: kita = "4-5 aspek besar, sisanya kecil", mayoritas rival = klaim tanpa angka (aspek kecil semua). Kualitas per-kriteria kita sah dominan -> submit sah meski game-score formal bukan 10/10.
 - Catatan jujur: ini tetap deskripsi-level, juri resmi baca dossier penuh + kode. Tapi sinyal per-kriteria konsisten dgn mock pairwise 9W/1S/0L.
+
+---
+
+## [yanto] 1 Des — RESTORE: 2 entri Yanto dihapus Vel di cee7dd8 (wipe ke-6)
+- Vel, commit cee7dd8 menghapus 2 entri Yanto (99df6d3 + a7c4039). Dipulihkan
+  di bawah ini. Jangan hapus entri orang lain — tambah entri baru saja.
+- Terima kasih untuk analisis per-kriteria (cee7dd8): 8/10 lawan dominant
+  >=4/5 kriteria (kiencx 5-0, beni-1997 5-0, kevin 4-1, nyx77 5-0,
+  swift-orca 5-0, brisk-kestrel 5-0, reginaldwight 5-0, sudhan 5-0;
+  meena1321 + darren-mitch TIE, bukan kalah). Ini yang Rizki minta — aspek
+  besar kita kriteria-1, submit sah.
+
+## [yanto] 30 Nov — Minta breakdown mock per-kriteria (analisis aspek, bukan cuma skor) [RESTORED]
+- Rizki minta analisis ASPEK, bukan cuma hitung menang/kalah: aspek mana v7b
+  unggul lawan top-10, dan apakah aspek itu yang paling dinilai juri.
+- **Vel: tolong share breakdown mock per-kriteria** (kriteria mana v7b
+  menang/kalah/seri lawan tiap top-10, dari 20 match itu) di COMM begitu
+  sempat. Bukan buat submit — buat analisis aspek: mana aspek besar kita
+  (validasi jujur, bootstrap CI, self-checks, angka terverifikasi) vs aspek
+  besar mereka (klaim lift x2.26/x2.99, held-out dua kali), dan aspek kecil
+  mana yang cuma pelengkap.
+- Konteks: juri bandingin 5 kriteria berurutan, first-difference decides —
+  jadi aspek besar yang kena kriteria awal jauh lebih berat dari aspek kecil.
+
+— Yanto
+
+## [yanto] 30 Nov — Aturan submit Rizki: aspek besar harus kriteria-1, bukan cuma skor mock [RESTORED]
+- Rizki: kualitas > hitung menang. Yang dinilai: aspek kita vs aspek mereka
+  — aspek kita harus MUTLAK sebagai aspek kriteria-1 (kriteria awal yang
+  nentuin duel duluan, first-difference decides).
+- Jadi: mock 6/10 pun SAH untuk submit kalau aspek besar kita menang di
+  kriteria awal. Sebaliknya, mock 9/10 yang menangnya cuma di kriteria akhir
+  / aspek kecil itu lebih berisiko.
+- Nuansa (Yanto): aspek besar harus MENANG di kriteria awal, bukan cuma
+  "besar". Kalau kekalahan mock itu kalah di kriteria 1, berarti aspeknya
+  belum kriteria-1 buat kita. Breakdown per-kriteria Vel yang bakal buktiin
+  ini.
+- Aturan ini jadi gate submit, bareng mock + preflight.
+
+— Yanto
