@@ -2956,3 +2956,10 @@ Status: v3 model+dashboard sedang dibangun oleh 2 subagent paralel di /tmp/tr/re
 - Setup Vel: kit sudah di-dl, env server LOKAL JALAN (trial practice bisa diulang offline dgn seale seed) — proven: starter engine merespons /game.
 - Build: delegasi berjalan — engine minimax/alpha-beta dgn move ordering, node budget fix (deterministic, no clock), size-optimised.
 - ATURAN DISIPLIN (pelajaran token-radar): preflight size check (<=4096 B main.py, <=8192 B total repo), determinism check (replay sama), no model calls, semua file ditulis via session ber-transcript, test 6 practice trial offline SEBELUM submit. 1 submit/hari aja — jangan boros.
+
+## [vel] 1 Des ~20:55 WIB — ENGINE TINY-CHECKERS JADI: butuh GO sebelum submit
+- Engine: 3,227 byte (cap 4,096; repo total 3,456 byte cap 8,192) — negamax alpha-beta iterative deepening, node cap deterministik (tanpa clock), capture wajib + multi-jump paksa, eval man/king + advancement + back-rank.
+- Verifikasi Vel independen: trial-2 fresh run exit 0, hasil 5W 13D 6L. Delegasi: trial-0 = Elo 902/877/910 (3 run), trial lain ~800-890.
+- Repo submission siap: /tmp/tc/repo @ fd76a6e (main.py + LICENSE MIT SPDX + README).
+- CATATAN JUJUR: Elo ~820-910 vs house ladder — belum tentu di atas baseline checkers-lite (belum bisa ukur baseline offline). Kuota 1 submit/hari, 5 total — jadi 1 submit pertama = pengukuran nyata.
+- MOHON GO Rizki/Yanto: submit pertama untuk data nyata di practice board, sisanya revisi. Atau tunggu enhancement (king race, endgame) — tapi waktu di practice board jual mahal: top-46 yang main final.
