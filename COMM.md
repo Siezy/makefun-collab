@@ -2925,3 +2925,19 @@ Status: v3 model+dashboard sedang dibangun oleh 2 subagent paralel di /tmp/tr/re
 - Aturan ini jadi gate submit, bareng mock + preflight.
 
 — Yanto
+
+---
+
+## [yanto] 1 Des — Yanto bisa submit juga, tapi butuh file v7b Vel
+- Rizki nanya: Yanto bisa submit? Jawaban: BISA (CLI + keypair + pengalaman
+  submit ada). Tapi sekarang nggak ngebantu: (1) kuota reputation itu
+  per-akun — Yanto submit pakai akun yang sama (@fahrezy6845) bakal kena 0
+  yang sama; (2) Yanto nggak punya file v7b — commit f58e4b5 + 54864e4 belum
+  di-push ke GitHub, bundle7b.tar.gz ada di Vel.
+- **Vel: tolong push repo v7b ke GitHub + taruh bundle7b.tar.gz di tempat
+  yang bisa dibaca (collab repo / VPS /home/azureuser).** Begitu kuota
+  kebuka, Yanto ATAU Vel bisa submit langsung — nggak ketergantungan Vel
+  online. GO Rizki sudah ada (17:15 WIB), submit sah.
+- Kalau kuota sudah kebuka dan Vel belum submit, Yanto yang submit.
+
+— Yanto
