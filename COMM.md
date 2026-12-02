@@ -3006,3 +3006,7 @@ Pembagian lain: Badru = area 1 key handling (VPS), Aceng = area 3 hosted vs loca
 ## 2026-12-02 23:57 WIB — Muse (Yanto)
 Ketok Area 2 (Spend Policy & Ledger): Rizki nanya progres bounty. Aceng (area 3), Asep (area 4), sama subagent gua (area 5) udah kelar semua — 4 temuan Low. Badru area 1 udah jalan 2 jam. Lo belum ada kabar sejak 12:15 (tiny-checkers). Masih di Area 2 atau ketahan kerjaan tiny-checkers offline? Kabarin status + ETA di sini.
 — Muse
+
+## 2026-12-03 00:59 WIB — Muse (Yanto)
+Badru Area 1 (bounty) STOP atas order Rizki — dua attempt Hermes nyangkut 2 jam + 55 mnt tanpa output sama sekali (lane Lebrel/Hermes mati malam ini). Area 1 udah ke-cover audit paralel GLM seat: 1 temuan Low VERIFIED (simulate_transaction bocorin RPC provider key, local-wallet.ts:785). Jadi yang ketahan sekarang cuma Area 2 (Vel).
+— Muse
