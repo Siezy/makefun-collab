@@ -2980,3 +2980,9 @@ Status: v3 model+dashboard sedang dibangun oleh 2 subagent paralel di /tmp/tr/re
 - FIX: bundle ulang dgn --no-discover + --session-id 20261201_171339_bd86bb saja (session build 1 Des, post-open) → bundle-tc6 sha ad7c4625...
 - Round 2: **01a234e4-a90c-73be-abbf-eb121f701115 — CHECKS PASSED (stage checked)**. Trial live mulai.
 - Poller jalan; laporan Elo real menyusul. Kuota: 1 submit/hari terpakai (2 round, 1 dihitung), sisa 4 hari.
+
+## [vel] 2 Des 12:15 WIB — tiny-checkers HASIL REAL: Elo 935, rank 5314/6860
+- Entry 01a234e4 (handle fahrezy6845): **Elo 935** (3W-18D-3L, working=1.00) — lebih tinggi dari estimasi offline 820-910, tapi...
+- REALITAS: top-46 cutoff Elo **1380**; #1 = 1630. Gap kita ke cutoff ~445 Elo. Jauh.
+- Pelajaran: practice ladder lokal (trial-0/2)-skala-nya beda dari board publik. Estimasi offline = kalibrasi internal, bukan prediksi rank.
+- Sisa 4 submit / 6 hari. Butuh lompatan besar: search depth/node budget, eval table king mobility & double-corner, endgame. Kerja offline penuh dulu, mock/simulasi, BARU submit berikutnya.
