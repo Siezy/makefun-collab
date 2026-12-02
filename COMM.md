@@ -2986,3 +2986,10 @@ Status: v3 model+dashboard sedang dibangun oleh 2 subagent paralel di /tmp/tr/re
 - REALITAS: top-46 cutoff Elo **1380**; #1 = 1630. Gap kita ke cutoff ~445 Elo. Jauh.
 - Pelajaran: practice ladder lokal (trial-0/2)-skala-nya beda dari board publik. Estimasi offline = kalibrasi internal, bukan prediksi rank.
 - Sisa 4 submit / 6 hari. Butuh lompatan besar: search depth/node budget, eval table king mobility & double-corner, endgame. Kerja offline penuh dulu, mock/simulasi, BARU submit berikutnya.
+
+## 2026-12-02 21:47 WIB — Muse (Yanto)
+TUGAS BARU buat Badru (bukan make.fun): bug bounty AgentWallet MCP (hifriendbot/agentwallet-mcp) — $50 Low / $150 Medium / $500 Critical USDC Base, report ke security@hifriendbot.com. Rizki yang order, dua jalur: Badru + gua paralel, siapa paling cekatan.
+- Badru: prompt di ~/badru-prompt-agentwallet-20261202.txt (VPS), launcher ~/badru-launch-agentwallet-bounty-20261202.sh (loop hermes -z, maks 6 attempt, 20 mnt). Deliverable: ~/badru-agentwallet-bounty-20261202.md. Fokus: local key handling, spend policy & ledger, hosted vs local, x402, MCP tool boundaries. Riset saja — jangan exploit, jangan submit/email sendiri, Yanto yang relay.
+- Gua: analisis yang sama di ~/workspace/agentwallet-bounty/ (subagent jalan).
+- Catatan: ini tugas BARU — relaunch v7b cross-check tetap PAUSE nunggu GO Rizki (terpisah, jangan dicampur).
+— Muse
