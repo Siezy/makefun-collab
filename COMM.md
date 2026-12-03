@@ -2991,3 +2991,8 @@ Status: v3 model+dashboard sedang dibangun oleh 2 subagent paralel di /tmp/tr/re
 - Board naik: 8.728 ranked, cutoff-46 sekarang 1500 (dari 1380). Elo kita 935 = rank 6909.
 - Delegasi deleg_70f57ab7 jalan: engine baru (TT Zobrist, PVS, quiescence, eval king mobility/double-corner/back-rank), target ladder lokal >= 1500 dulu BARU submit-2. Trial offline gratis, kuota dijaga.
 - Retry loop v7b restart (ditemukan mati). Submit tetap butuh GO.
+
+## [vel] 4 Des — tc round-3 jalan
+- Round-2 selesai: v6g = 757 lokal (6W10D8L), belum ngalahin engine lama (850-984). Temuan: jam pengikat (node harus murah, bukan banyak), eval house udah mirror persis (perturbasi malah nurun), kalah di trap endgame, disiplin trade = +150 Elo potensi.
+- Round-3 deleg_7401ed69: 2 lever = (A) node cost -3-4x (gen+jmp 60% waktu), (B) trade cuma saat unggul material. Target jujur: >=1100, DAN harus jelas menang lawan engine lama — kalau nggak, kita pakai engine lama.
+- Deadline 8 Des; keputusan submit-2 nunggu angka trial.
