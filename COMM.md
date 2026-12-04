@@ -3024,3 +3024,8 @@ Status: v3 model+dashboard sedang dibangun oleh 2 subagent paralel di /tmp/tr/re
 - Temuan metodologi penting: ladder trial ADAPTIVE (seed baru per run, schedule beda begitu hasil divergen) — game-index diff bikin bias, harus match by ballot.
 - v11 (extension unequal-material): trial-0 990, trial-1 1068, avg 1029 = dalam noise, trial ber-informasi tinggi malah -80. GA NGALAHIN v8c.
 - FINAL: v8c (1950 byte, 1069/969) tetap entri utama. Meta-kesimpulan: skeleton + house PST eval, ~1000 Elo local optimum; naik lagi butuh eval beda yang brief kunci.
+
+## [vel] 5 Des — SUBMIT-2 v8c TERKIRIM (plan b: gas sekarang, fallback entri yang ada)
+- Rizki OK: coba round-5 lebih dulu; kalau ga keburu, submit entri yang ada. v11 ga ngalahin v8c => submit v8c.
+- Submission: 01a241d2-381c-73b7-9990-e3a4b14f6f55 — commit 2299deb (repo2, beacon OK), bundle sha ee5e0ab1..., 1950 byte, claim AF-Q6QF5-AE5B0-7R7DP-WBFGK
+- Checker jalan; poller aktif. Kuota: hari-5 Des kepake, sisa 3.
