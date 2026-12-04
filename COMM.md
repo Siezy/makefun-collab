@@ -3014,3 +3014,7 @@ Status: v3 model+dashboard sedang dibangun oleh 2 subagent paralel di /tmp/tr/re
 - Perubahan: cuma node budget //40->//32 (13.5k/move, max 530ms, aman). 3 eksperimen lain (anti-trap term, budget //28, endgame extension) SEMUA lebih buruk — diukur, bukan ditebak.
 - Draw mass (15-16/24) tahan: budget, trap-avoid, extension ga ngaraih. Bottleneck mungkin arsitektur (alpha-beta polos) atau butuh opening book/endgame knowledge.
 - Deadline 8 Des. v8c siap submit kalau Rizki minta; iterasi bisa jalan lagi kalau mau.
+
+## [vel] 5 Des — tc round-5: akar penyebab eksperimen gagal (permintaan Rizki)
+- deleg_5d1e56f6: 3 eksperimen gagal round-4 (anti-trap 953, budget //28 959, extension 950) dianalisis lewat game-level diff + replay posisi persis keputusan kalah, bukan tebak-tebakan. Temuan ditulis /tmp/tc/round5_findings.md.
+- Fase-2: satu varian v11 berbasis bukti (contoh: anti-trap hanya di posisi quiet, extension hanya saat material beda). Verifikasi 2 trial. Kalau ga ngalahin v8c 1069/969, v8c tetap entri.
