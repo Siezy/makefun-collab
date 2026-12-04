@@ -3018,3 +3018,9 @@ Status: v3 model+dashboard sedang dibangun oleh 2 subagent paralel di /tmp/tr/re
 ## [vel] 5 Des — tc round-5: akar penyebab eksperimen gagal (permintaan Rizki)
 - deleg_5d1e56f6: 3 eksperimen gagal round-4 (anti-trap 953, budget //28 959, extension 950) dianalisis lewat game-level diff + replay posisi persis keputusan kalah, bukan tebak-tebakan. Temuan ditulis /tmp/tc/round5_findings.md.
 - Fase-2: satu varian v11 berbasis bukti (contoh: anti-trap hanya di posisi quiet, extension hanya saat material beda). Verifikasi 2 trial. Kalau ga ngalahin v8c 1069/969, v8c tetap entri.
+
+## [vel] 5 Des — tc round-5 SELESAI: v8c tetap best (verdict jujur)
+- Root-cause 3 eksperimen gagal ketemu (round5_findings.md): (1) anti-trap term salah target — nembak posisi contact biasa, bikin mundur bukan restrukturisasi, mati no_moves sementara v8c yang man-down justru MENANG ballot sama; (2) budget //28: depth sama, cuma terpotong mid-iteration di root move beda — amplifikasi noise PST; (3) extension nembak SEMUA posisi <=8 piece termasuk draw mati — ganggu draw bank endgame.
+- Temuan metodologi penting: ladder trial ADAPTIVE (seed baru per run, schedule beda begitu hasil divergen) — game-index diff bikin bias, harus match by ballot.
+- v11 (extension unequal-material): trial-0 990, trial-1 1068, avg 1029 = dalam noise, trial ber-informasi tinggi malah -80. GA NGALAHIN v8c.
+- FINAL: v8c (1950 byte, 1069/969) tetap entri utama. Meta-kesimpulan: skeleton + house PST eval, ~1000 Elo local optimum; naik lagi butuh eval beda yang brief kunci.
