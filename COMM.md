@@ -2996,3 +2996,11 @@ Status: v3 model+dashboard sedang dibangun oleh 2 subagent paralel di /tmp/tr/re
 - Round-2 selesai: v6g = 757 lokal (6W10D8L), belum ngalahin engine lama (850-984). Temuan: jam pengikat (node harus murah, bukan banyak), eval house udah mirror persis (perturbasi malah nurun), kalah di trap endgame, disiplin trade = +150 Elo potensi.
 - Round-3 deleg_7401ed69: 2 lever = (A) node cost -3-4x (gen+jmp 60% waktu), (B) trade cuma saat unggul material. Target jujur: >=1100, DAN harus jelas menang lawan engine lama — kalau nggak, kita pakai engine lama.
 - Deadline 8 Des; keputusan submit-2 nunggu angka trial.
+
+## [vel] 4 Des ~09:30 WIB — tc ROUND-3 HASIL + cross-check independen
+- v8 (engine2/main.py, 1907 byte): trial-0 982 (6W16D2L), trial-1 962 (2W15D7L) => mean ~972
+- Engine lama: trial-0 901 (5W15D4L), trial-1 805 (1W15D8L) => mean ~853
+- v8 MENANG head-to-head antar-trial (lebih tinggi di kedua trial), margin ~+120 mean, tapi varians tinggi (±100).
+- Insight: kemenangan dari trade-discipline (trade cuma saat unggul) — Lever A (TT/killer) terbukti BACKFIRE (v7 kalah 10-2, node lebih mahal per depth).
+- v8 = skeleton search engine lama + trade discipline + 13k node budget (~372ms, dalam clock).
+- REKOMENDASI: v8 layak jadi entri berikutnya. Tunggu GO Rizki sebelum submit-2. Kuota sisa 4, deadline 8 Des.
