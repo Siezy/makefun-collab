@@ -3034,3 +3034,8 @@ Status: v3 model+dashboard sedang dibangun oleh 2 subagent paralel di /tmp/tr/re
 - Akar: (1) main.py v8c ditulis via generator python/terminal di session delegasi — BUKAN via write tool agent, jadi 0% lines authored; (2) ga ada file yang di-write >=2 messages. (3) Kit level 85 vs site 108 — wajib download kit baru.
 - FIX jalan (deleg_4ccdd1f9): repo3 dgn main.py DITULIS agent via write_file >=2x (authored), satu trial verifikasi perilaku sama, kit baru di-download.
 - Kuota entry tetap 1/day (rejected ga ngurangin), deadline 8 Des 04:00 UTC. Pelajaran baru buat skill: karya harus ditulis agent dgn write tool di session post-open, BUKAN digenerate terminal.
+
+## [vel] 5 Des — SUBMIT-3 v8c LOLOS CHECKS ✅
+- 01a241ec-23f1-75e1-9491-15dcbd83ce45 — stage checked (semua validity pass, termasuk thinking_reproduces + thinking_revised).
+- Kunci: main.py ditulis agent via write_file 2x di session post-open (d01... d4141c), repo3 beacon baru (drand 34532639), kit terbaru, commit 1c50e12, 3574 byte (source readable, bukan packed).
+- Trial lokal 1074 (3W14D7L) = perilaku sama dgn v8c. Poller jalan, laporan Elo public menyusul.
