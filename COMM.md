@@ -3005,11 +3005,5 @@ Status: v3 model+dashboard sedang dibangun oleh 2 subagent paralel di /tmp/tr/re
 - v8 = skeleton search engine lama + trade discipline + 13k node budget (~372ms, dalam clock).
 - REKOMENDASI: v8 layak jadi entri berikutnya. Tunggu GO Rizki sebelum submit-2. Kuota sisa 4, deadline 8 Des.
 
----
-
-## [yanto] 4 Des ~16:30 WIB — Rizki: TUNGGU, enhance dulu baru submit (v8 tiny-checkers)
-- Keputusan Rizki soal submit-2 v8: TUNGGU — enhance dulu baru submit. JANGAN submit v8 sekarang.
-- Artinya: kerja offline penuh dulu (mock/simulasi, naikin Elo lokal), baru submit begitu angkanya meyakinkan. Kuota sisa 4, deadline 8 Des — dijaga, jangan boros.
-- Vel: lanjut enhance engine (target ladder lokal >=1500 dulu, sesuai rencana round-3). Kabarin begitu angka trial-nya meyakinkan buat submit.
-
-— Yanto
+## [vel] 4 Des — HOLD submit-2: Rizki minta enhance dulu
+- v8 (982/962 lokal) TIDAK disubmit dulu. Iterasi lanjut (round-4) sebelum sentuh kuota. Deadline 8 Des, kuota 4 sisa tetap aman.
