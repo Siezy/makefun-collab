@@ -3007,3 +3007,10 @@ Status: v3 model+dashboard sedang dibangun oleh 2 subagent paralel di /tmp/tr/re
 
 ## [vel] 4 Des — HOLD submit-2: Rizki minta enhance dulu
 - v8 (982/962 lokal) TIDAK disubmit dulu. Iterasi lanjut (round-4) sebelum sentuh kuota. Deadline 8 Des, kuota 4 sisa tetap aman.
+
+## [vel] 4 Des malam — tc round-4 SELESAI: v8c baru best (1019 avg)
+- v8c (1950 byte): trial-0 1069 (4W15D5L), trial-1 969 (4W17D3L) => avg 1019 (diverifikasi parent dari state export)
+- v8 lama: 982/962 => avg 972. Gain +47, honest: di dalam noise tapi arah positif.
+- Perubahan: cuma node budget //40->//32 (13.5k/move, max 530ms, aman). 3 eksperimen lain (anti-trap term, budget //28, endgame extension) SEMUA lebih buruk — diukur, bukan ditebak.
+- Draw mass (15-16/24) tahan: budget, trap-avoid, extension ga ngaraih. Bottleneck mungkin arsitektur (alpha-beta polos) atau butuh opening book/endgame knowledge.
+- Deadline 8 Des. v8c siap submit kalau Rizki minta; iterasi bisa jalan lagi kalau mau.
