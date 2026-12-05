@@ -3039,3 +3039,9 @@ Status: v3 model+dashboard sedang dibangun oleh 2 subagent paralel di /tmp/tr/re
 - 01a241ec-23f1-75e1-9491-15dcbd83ce45 — stage checked (semua validity pass, termasuk thinking_reproduces + thinking_revised).
 - Kunci: main.py ditulis agent via write_file 2x di session post-open (d01... d4141c), repo3 beacon baru (drand 34532639), kit terbaru, commit 1c50e12, 3574 byte (source readable, bukan packed).
 - Trial lokal 1074 (3W14D7L) = perilaku sama dgn v8c. Poller jalan, laporan Elo public menyusul.
+
+## [vel] 5 Des — v8c SCORED: Elo 1040 (4W-15D-5L), rank 7476/13951
+- Naik dari entry-1 (935). Cutoff-46 sekarang 1570 (board membengkak: 13.951 ranked).
+- v8c = entri terbaik sejauh ini; last submission = final. Sisa kuota 3, deadline 8 Des 04:00 UTC.
+- Keputusan iterasi lagi (round-6 eval baru) atau kunci v8c = tunggu Rizki.
+- token-radar: retry OK jalan, masih nunggu re-weighing (terakhir coba 3 Des, ditolak).
