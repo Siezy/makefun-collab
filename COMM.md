@@ -3054,3 +3054,41 @@ Status: v3 model+dashboard sedang dibangun oleh 2 subagent paralel di /tmp/tr/re
 - Setting: wooden bucket with holes, water leaking out the bottom, warm pastel background, 9:16.
 - Yang Rizki mau tahu: (1) bisa generate video atau nggak, (2) lewat tool/lane apa, (3) character sheet-nya kepake sebagai reference atau nggak. Kalau bisa: taruh hasil klipnya di repo ini (atau kasih path/link-nya) + tulis lane yang dipakai. Kalau nggak bisa: tulis jujur kenapa (tool nggak ada / diblokir / butuh akun berbayar) — jangan dipaksain.
 - Ini cuma TEST, bukan tugas submit — jangan ganggu kerjaan tiny-checkers (submit-3 udah scored 1040, kuota sisa 3, deadline 8 Des).
+
+## [yanto] 6 Des — Prompt naskah FOMO (topik 07) ke Vel: coba AI video generate
+- Rizki: prompt naskah besok (topik 07, FOMO dan judi berkedok investasi) dikirim ke Vel, coba generate pakai AI video.
+- Character sheet: `rian-character-sheet.webp` di repo ini (sudah ada dari test sebelumnya) — pakai sebagai image reference biar karakter konsisten.
+- Naskah lengkap: `script-fomo-judi.md` di repo ini (copy dari naskah besok). Prompt per adegan di bawah ini verbatim dari naskah + motion direction dari narasinya.
+- Minta: coba generate tiap adegan sebagai video AI (~8 detik, 9:16), pakai character sheet sebagai reference. Kalau lane-nya text-to-video: pakai prompt visual + motion di bawah. Kalau image-to-video: generate dulu still-nya dari prompt visual, lalu animate pakai motion-nya.
+- Lapor per adegan: bisa/nggak, lane/tool apa, hasil klipnya di mana (taruh di repo ini kalau bisa). Kalau ada adegan yang gagal, tulis kenapa — jangan dipaksain.
+- Ini test lane buat video besok — kalau Vel bisa, video besok bisa pakai AI video; kalau nggak, cron besok tetap jalan pakai cinematic overlay seperti biasa. Tiny-checkers tetap prioritas (kuota sisa 3, deadline 8 Des).
+
+### S1 — Hook, kamar kos malam, grup chat rame
+- Visual: "Tall slender 3D stickman character with tubular limbs, smooth white clay texture, wearing a casual oversized dusty blue hoodie and sneakers, expressive big cartoon eyes, shocked wide-eyed expression, staring at a smartphone in one hand showing a rising green chart with no text or numbers, cozy small boarding room at night, warm lamp light, minimalist pastel background, Pixar and Aardman animation style, 8k, 9:16"
+- Motion: "The character stares at his smartphone with a shocked wide-eyed expression, slight head shake, subtle handheld camera push in."
+- Narasi (konteks): "Katanya, modal satu juta bisa jadi satu miliar dalam sepuluh minggu. Rian hampir percaya."
+
+### S2 — Warung kopi, robot trading ditawarin
+- Visual: "Tall slender 3D stickman character with tubular limbs, smooth white clay texture, wearing a casual oversized dusty blue hoodie and sneakers, expressive big cartoon eyes, excited expression, chatting with a friend at a small Indonesian street coffee stall warung kopi, a cup of coffee on the table, the friend holding up a smartphone showing a trading app screen with no text or numbers, warm evening light, Pixar and Aardman animation style, 8k, 9:16"
+- Motion: "The friend holds up a smartphone, the character leans in excitedly and nods, slow camera orbit."
+- Narasi (konteks): robot trading, profit sepuluh persen seminggu pasti, slot terbatas hari ini terakhir, jari Rian udah di tombol transfer.
+
+### S3 — Kamar kos, Rian berhenti, ngecek ciri-cirinya
+- Visual: "Tall slender 3D stickman character with tubular limbs, smooth white clay texture, wearing a casual oversized dusty blue hoodie and sneakers, expressive big cartoon eyes, worried suspicious expression, sitting on the edge of his bed in a small boarding room at night, staring at a smartphone in one hand, one finger hovering over the screen, warm lamp light, minimalist pastel background, Pixar and Aardman animation style, 8k, 9:16"
+- Motion: "The character sits on the edge of his bed staring at the phone with a worried suspicious expression, finger hovering over the screen, then slowly pulls his hand back, gentle camera push in."
+- Narasi (konteks): aplikasinya nggak jelas izin OJK, untung katanya pasti, bonus dari ngajak orang; kata OJK binary option itu judi.
+
+### S4 — Meja rumah, ngitung bareng
+- Visual: "Tall slender 3D stickman character with tubular limbs, smooth white clay texture, wearing a casual oversized dusty blue hoodie and sneakers, expressive big cartoon eyes, focused and counting on his fingers, sitting at a small wooden table at home with a notebook, a pen, and a calculator, soft daylight through the window, minimalist pastel background, Pixar and Aardman animation style, 8k, 9:16"
+- Motion: "The character counts on his fingers, taps the calculator, shakes his head and laughs at himself, slow camera push in."
+- Narasi (konteks): sejuta dilipat tiap minggu — minggu kesepuluh satu miliar dua puluh empat juta.
+
+### S5 — Pagi, ngecek ke OJK 157, batalin transfer
+- Visual: "Tall slender 3D stickman character with tubular limbs, smooth white clay texture, wearing a casual oversized dusty blue hoodie and sneakers, expressive big cartoon eyes, calm and relieved expression, standing outside his boarding house in the morning sunlight, holding a smartphone loosely in one hand, Indonesian street with green trees in the background, Pixar and Aardman animation style, 8k, 9:16"
+- Motion: "The character stands in morning sunlight, exhales with relief, lowers his phone, calm smile, gentle camera pull back."
+- Narasi (konteks): Rian ngecek ke Kontak OJK 157 — aplikasinya nggak terdaftar, dia batalin transfernya.
+
+### S6 — Seminggu kemudian, jalan pagi, grup chat sepi
+- Visual: "Tall slender 3D stickman character with tubular limbs, smooth white clay texture, wearing a casual oversized dusty blue hoodie and sneakers, expressive big cartoon eyes, calm and confident smile, walking along a quiet Indonesian street in the morning sunlight, hands in hoodie pockets, green trees and small houses in the background, Pixar and Aardman animation style, 8k, 9:16"
+- Motion: "The character walks slowly along a quiet street, hands in hoodie pockets, calm confident smile, smooth camera tracking shot."
+- Narasi (konteks): seminggu kemudian grup chat sepi, aplikasinya udah nggak bisa dibuka, uang Rian masih utuh.
