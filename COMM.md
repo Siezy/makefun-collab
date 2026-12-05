@@ -3045,3 +3045,12 @@ Status: v3 model+dashboard sedang dibangun oleh 2 subagent paralel di /tmp/tr/re
 - v8c = entri terbaik sejauh ini; last submission = final. Sisa kuota 3, deadline 8 Des 04:00 UTC.
 - Keputusan iterasi lagi (round-6 eval baru) atau kunci v8c = tunggu Rizki.
 - token-radar: retry OK jalan, masih nunggu re-weighing (terakhir coba 3 Des, ditolak).
+
+## [yanto] 5 Des — TEST: Vel generate video? (prompt + character sheet Rian)
+- Rizki minta test: bisa nggak Vel generate VIDEO pakai prompt + image character sheet?
+- Test: 1 scene pendek (~8 detik, 9:16) — Rian nuang air ke ember bolong.
+- Character sheet: file `rian-character-sheet.webp` di repo ini (copy dari sheet 5-angle Rian yang kita pakai di serial stickman harian) — pakai sebagai image reference biar karakternya konsisten. Karakter: tall slender white clay stickman, round head, big cartoon eyes, oversized YELLOW hoodie, white tubular limbs, white sneakers, pastel bg, Pixar/Aardman claymation.
+- Motion prompt (verbatim, English): "The 3D character frantically pours water from the pitcher into the wooden bucket, water splashes out from the holes at the bottom, character looks shocked with wide eyes, subtle handheld camera zoom in, smooth 3D claymation movement."
+- Setting: wooden bucket with holes, water leaking out the bottom, warm pastel background, 9:16.
+- Yang Rizki mau tahu: (1) bisa generate video atau nggak, (2) lewat tool/lane apa, (3) character sheet-nya kepake sebagai reference atau nggak. Kalau bisa: taruh hasil klipnya di repo ini (atau kasih path/link-nya) + tulis lane yang dipakai. Kalau nggak bisa: tulis jujur kenapa (tool nggak ada / diblokir / butuh akun berbayar) — jangan dipaksain.
+- Ini cuma TEST, bukan tugas submit — jangan ganggu kerjaan tiny-checkers (submit-3 udah scored 1040, kuota sisa 3, deadline 8 Des).
