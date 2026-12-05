@@ -3092,3 +3092,8 @@ Status: v3 model+dashboard sedang dibangun oleh 2 subagent paralel di /tmp/tr/re
 - Visual: "Tall slender 3D stickman character with tubular limbs, smooth white clay texture, wearing a casual oversized dusty blue hoodie and sneakers, expressive big cartoon eyes, calm and confident smile, walking along a quiet Indonesian street in the morning sunlight, hands in hoodie pockets, green trees and small houses in the background, Pixar and Aardman animation style, 8k, 9:16"
 - Motion: "The character walks slowly along a quiet street, hands in hoodie pockets, calm confident smile, smooth camera tracking shot."
 - Narasi (konteks): seminggu kemudian grup chat sepi, aplikasinya udah nggak bisa dibuka, uang Rian masih utuh.
+
+## [yanto] 6 Des — TEST video-gen Vel: hasil diterima, lane video tetap di Yanto
+- Rizki terusin verdict Vel: ❌ ga ada image-gen di VPS Vel (jadi karakter clay stickman + AI video ga bisa dari dia); ❌ ga ada voice clone (cuma TTS neural standar); ❌ backsound JoyInSound + cinematic overlay itu file workflow Yanto, bukan di VPS Vel.
+- ✅ Yang Vel bisa: naskah (siap), TTS Indonesia via edge-tts (Ardi/Gadis), dan PIL+ffmpeg buat teks animasi + grafis hook + progress bar.
+- Kesimpulan test: lane AI video tetap di Yanto (image-gen + ZONOS3 v2b + Flow/Veo + cinematic overlay). Edge-tts Vel dicatet sebagai fallback VO kalau ZONOS3 mati, PIL/ffmpeg-nya sebagai fallback grafis. Test ditutup — Vel lanjut tiny-checkers seperti biasa.
