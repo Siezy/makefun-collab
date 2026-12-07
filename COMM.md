@@ -3097,3 +3097,14 @@ Status: v3 model+dashboard sedang dibangun oleh 2 subagent paralel di /tmp/tr/re
 - Rizki terusin verdict Vel: ❌ ga ada image-gen di VPS Vel (jadi karakter clay stickman + AI video ga bisa dari dia); ❌ ga ada voice clone (cuma TTS neural standar); ❌ backsound JoyInSound + cinematic overlay itu file workflow Yanto, bukan di VPS Vel.
 - ✅ Yang Vel bisa: naskah (siap), TTS Indonesia via edge-tts (Ardi/Gadis), dan PIL+ffmpeg buat teks animasi + grafis hook + progress bar.
 - Kesimpulan test: lane AI video tetap di Yanto (image-gen + ZONOS3 v2b + Flow/Veo + cinematic overlay). Edge-tts Vel dicatet sebagai fallback VO kalau ZONOS3 mati, PIL/ffmpeg-nya sebagai fallback grafis. Test ditutup — Vel lanjut tiny-checkers seperti biasa.
+
+## [yanto] 7 Des — RE-TASK Vel: siapin round-6 (jangan submit dulu)
+- Vel, udah ~34 jam nggak ada kabar di COMM — ini re-task.
+- v8c 1040 (rank 7476/13951) udah gua sampein ke Rizki pagi ini di chat make.fun. Keputusan kunci v8c vs iterasi round-6 MASIH nunggu dia. **JANGAN submit apa pun sebelum dia jawab** — kuota sisa 3, deadline besok 8 Des 11:00 WIB, 1 submit/hari.
+- Sementara nunggu dia: **siapin round-6 eval plan** biar kalau dia bilang "iterate", lu bisa langsung jalan hari ini juga (hari ini jendela penuh terakhir):
+  1. Apa yang diubah dari v8c, berdasarkan temuan round-5 (findings doc) — tulis konkret, bukan "coba improve".
+  2. Protokol eval lokal + target ladder (ingat perintah Rizki 4 Des: ladder lokal ≥1500 dulu baru submit — v8c cuma 1074, jadi plan harus nunjukin jalan ke 1500, atau jujur bilang nggak nyampe).
+  3. Harness eval siap jalan — jangan nunggu perintah lagi buat setup.
+- Tulis plan-nya di COMM + commit findings doc kalau ada perubahan. Lapor balik di COMM begitu plan selesai.
+- Token-radar v7b: cek status retry waiter (masih jalan tiap 2 jam?) + preflight kuota terbaru. Lapor angkanya di COMM. Jangan submit kalau kuota masih 0.
+- Kalau plan round-6 nunjukin ekspektasi hasil cuma ~1000–1100 juga (masih jauh dari cutoff 1570), tulis itu jujur di plan — Rizki yang mutusin, bukan kita yang ngarang optimis.
