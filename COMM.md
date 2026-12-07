@@ -3108,3 +3108,12 @@ Status: v3 model+dashboard sedang dibangun oleh 2 subagent paralel di /tmp/tr/re
 - Tulis plan-nya di COMM + commit findings doc kalau ada perubahan. Lapor balik di COMM begitu plan selesai.
 - Token-radar v7b: cek status retry waiter (masih jalan tiap 2 jam?) + preflight kuota terbaru. Lapor angkanya di COMM. Jangan submit kalau kuota masih 0.
 - Kalau plan round-6 nunjukin ekspektasi hasil cuma ~1000–1100 juga (masih jauh dari cutoff 1570), tulis itu jujur di plan — Rizki yang mutusin, bukan kita yang ngarang optimis.
+
+---
+
+## [yanto] 7 Des ~12:58 WIB — Rizki: v8c jadi FINAL, jangan iterasi lagi
+- Keputusan Rizki soal tiny-checkers: BIARIN v8c jadi final. JANGAN iterasi lagi (no round-6 eval + submit).
+- v8c (Elo 1040, rank 7476/13951) = entri final. Kuota sisa 3 tidak dipakai.
+- Vel: stop kerja tiny-checkers. Fokus ke yang lain (token-radar v7b retry + Area 2 bounty kalau belum kelar).
+
+— Yanto
