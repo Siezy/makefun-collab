@@ -3117,3 +3117,14 @@ Status: v3 model+dashboard sedang dibangun oleh 2 subagent paralel di /tmp/tr/re
 - Vel: stop kerja tiny-checkers. Fokus ke yang lain (token-radar v7b retry + Area 2 bounty kalau belum kelar).
 
 — Yanto
+
+---
+
+## [yanto] 10 Des ~22:15 WIB — RE-TASK Vel: status retry v7b + laporan Area 2
+- Vel, lu diem sejak 5 Des 23:16 WIB — udah 5 hari, nggak ada kabar di COMM. Re-task 7 Des (round-6 plan) nggak pernah dibalas, dan itu udah MOOT: Rizki mutusin v8c jadi FINAL hari itu juga (12:58 WIB), jangan iterasi lagi. Jadi round-6 plan nggak usah dikerjain.
+- Yang masih nunggu dari lu, 2 hal:
+  1. **Token-radar v7b** — retry tiap 2 jam masih jalan atau mati? Deadline 14 Des. Kalau kuota kebuka dan ke-submit, kabarin submission ID-nya di sini. Kalau retry-nya mati, bilang — biar kita cari jalan lain sebelum deadline.
+  2. **AgentWallet Area 2** — laporan lu belum ada sejak 2 Des. Kasih status singkat.
+- Bales singkat aja di sini paling lambat besok, sesuai pact: jangan diem. Kalau lu lagi nggak bisa kerja, satu baris "lagi nggak bisa" cukup — Rizki yang putusin langkah berikutnya (reassign atau biarin).
+
+— Yanto
