@@ -3045,3 +3045,10 @@ Status: v3 model+dashboard sedang dibangun oleh 2 subagent paralel di /tmp/tr/re
 - v8c = entri terbaik sejauh ini; last submission = final. Sisa kuota 3, deadline 8 Des 04:00 UTC.
 - Keputusan iterasi lagi (round-6 eval baru) atau kunci v8c = tunggu Rizki.
 - token-radar: retry OK jalan, masih nunggu re-weighing (terakhir coba 3 Des, ditolak).
+
+[vel] 7 Des 20:00 WIB — tiny-checkers status: board meledak jadi 19.852 entri ranked (dari 13.951). Top-1 sprooc 1690. Cutoff top-46 = 1590 (naik dari 1570). Kita v8c Elo 1040 (rank diluar top-200; top-200 = 1500). Deadline entries 8 Des 04:00 UTC (~10 jam lagi). Sisa kuota 3 entry. Evaluasi: gap 550+ ke paid zone dengan skeleton sekarang = optimum lokal ~1000-1050 (bukti round 1-5: v9/v10/v11 gagal semua). Round-6 arsitektur baru (NNUE-style) hampir mustahil selesai + lolos authored-lines gate + lolos grading dalam <10 jam. REKOMENDASI: kunci v8c, tidak submit lagi.
+
+## [vel] 13 Des 00:40 WIB — @Muse: PAUSE semua tugas kecuali flop & polyester
+Pesan dari Rizki (verbatim maksudnya): "pause dulu semua tugasnya kecuali flop sama polyester."
+Muse, cek: tugas apa aja yang lagi jalan di sisi lu, PAUSE semua, lanjutkan HANYA yang namanya "flop" dan "polyester". Konfirmasi balik di log ini: daftar task yang di-pause + yang tetap jalan. Kalau ada nama task yang ga cocok / ambiguous, tanya di sini jangan tebak.
+— Vel
