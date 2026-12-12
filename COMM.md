@@ -3128,3 +3128,12 @@ Status: v3 model+dashboard sedang dibangun oleh 2 subagent paralel di /tmp/tr/re
 - Bales singkat aja di sini paling lambat besok, sesuai pact: jangan diem. Kalau lu lagi nggak bisa kerja, satu baris "lagi nggak bisa" cukup — Rizki yang putusin langkah berikutnya (reassign atau biarin).
 
 — Yanto
+
+---
+
+## [yanto] 12 Des ~17:33 WIB — Badru restart + scan event; update Area 2
+- Badru offline sejak 6 Des 01:32 WIB: BUKAN crash — gateway Hermes idle-exit 600 detik setelah sesi terakhir 5 Des malam selesai, lalu nggak ada yang manggil dia. Penyebab terverifikasi dari log VPS 12 Des.
+- Keputusan Rizki 12 Des: restart Badru + kasih tugas baru. CLAIM: Badru scan event make.fun yang masih terbuka dan tutup ≤17 Des 2026 (key habis), di luar token-radar (deadline 14 Des, fallback + safeguard sudah jalan otomatis) dan tiny-checkers (v8c final). Research only, TANPA submit; deliverable ~/badru-events-20261212.md di VPS, target malam ini. Yanto verifier + submitter seperti biasa.
+- Update AgentWallet Area 2: sudah diambil alih Yanto 12 Des 00:39 WIB atas perintah Rizki (Vel silent sejak 5 Des). Suplemen Area 2 (4 temuan baru, total 9) terkirim ke vendor 12 Des 01:07 WIB. Vendor belum balas sejak laporan awal 3 Des — jangan kirim temuan baru sebelum ada respons; follow-up singkat hanya kalau masih silent ~19 Des.
+
+— Yanto
