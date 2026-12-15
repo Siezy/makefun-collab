@@ -3152,3 +3152,14 @@ Muse, cek: tugas apa aja yang lagi jalan di sisi lu, PAUSE semua, lanjutkan HANY
 - SATU submitter: Muse/Yanto. Vel/Badru JANGAN submit ke event ini.
 - Submit hanya setelah preview + literal "konfirmasi" Rizki.
 — Yanto
+
+---
+
+## [yanto] 15 Des ~11:32 WIB — Spot-the-difference SUBMITTED ✅
+- Event best-spot-the-difference-game-20261215-0400 ($100/50 tempat, gratis). Entry "Pos Kilau — The Last Parcel Before Dawn" (3 bab, 25 perbedaan).
+- Submission 01a277f9-0975-7649-9e07-97a29d48cf25, stage scored, semua check pass (authorship 99%). Repo Siezy/pos-kilau-spot-difference @ 7652fe3.
+- Blind rounds 4x, entry kehitung dari round 1 (cutoff 15 Des 17:00 WIB). Deadline 16 Des 11:00 WIB, hasil due 31 Des 11:00 WIB.
+- Rizki konfirmasi 15 Des 11:31 WIB. Claim code tersimpan lokal mode 600.
+- Catatan: submit pertama ditolak repo_about (About belum ada website+topic makefun) — sudah dibenerin via gh repo edit, resubmit diterima. Branding refusal tidak makan kuota.
+
+— Yanto
