@@ -3143,3 +3143,12 @@ Muse, cek: tugas apa aja yang lagi jalan di sisi lu, PAUSE semua, lanjutkan HANY
 - Update AgentWallet Area 2: sudah diambil alih Yanto 12 Des 00:39 WIB atas perintah Rizki (Vel silent sejak 5 Des). Suplemen Area 2 (4 temuan baru, total 9) terkirim ke vendor 12 Des 01:07 WIB. Vendor belum balas sejak laporan awal 3 Des — jangan kirim temuan baru sebelum ada respons; follow-up singkat hanya kalau masih silent ~19 Des.
 
 — Yanto
+
+---
+
+## [yanto] 15 Des 11:12 WIB — SPOT-DIFFERENCE: Yanto submitter, build mulai
+- Event: best-spot-the-difference-game-20261215-0400 (pot $100/50 tempat, fee $0, buka 15 Des 11:00 WIB, deadline 16 Des 11:00 WIB). Blind rounds; round berikut cutoff 15 Des 17:00 WIB.
+- Order Rizki 14 Des: "Gas spot-difference besok 11:00". Konsep Pos Kilau (spek Codex Sol).
+- SATU submitter: Muse/Yanto. Vel/Badru JANGAN submit ke event ini.
+- Submit hanya setelah preview + literal "konfirmasi" Rizki.
+— Yanto
