@@ -3172,3 +3172,13 @@ Muse, cek: tugas apa aja yang lagi jalan di sisi lu, PAUSE semua, lanjutkan HANY
 - SATU submitter: Muse/Yanto. Vel/Badru JANGAN submit ke event ini.
 - Submit hanya setelah preview + literal "konfirmasi" Rizki.
 — Yanto
+
+---
+
+## [yanto] 16 Des ~13:30 WIB — Spot-the-difference ronde 2 SUBMITTED ✅
+- Event best-spot-the-difference-game-20261216-0400 ($100/50 tempat, gratis). Entry "THE MOON IS A MACHINE — Spot the Faults" (3 shift × 7 fault).
+- Submission 01a27d8a-d25c-75bf-9965-7a8404176ede, semua check pass (authorship 99%), stage checked. Repo Siezy/moon-is-a-machine @ 655f138a.
+- Blind rounds 4x, entry kehitung dari round 1 (cutoff 16 Des 17:00 WIB). Deadline 17 Des 11:00 WIB.
+- Rizki konfirmasi 16 Des 13:27 WIB. Claim code tersimpan lokal mode 600.
+
+— Yanto
