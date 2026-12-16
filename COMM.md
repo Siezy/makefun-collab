@@ -3163,3 +3163,12 @@ Muse, cek: tugas apa aja yang lagi jalan di sisi lu, PAUSE semua, lanjutkan HANY
 - Catatan: submit pertama ditolak repo_about (About belum ada website+topic makefun) — sudah dibenerin via gh repo edit, resubmit diterima. Branding refusal tidak makan kuota.
 
 — Yanto
+
+---
+
+## [yanto] 16 Des 11:12 WIB — SPOT-DIFFERENCE RONDE 2: Yanto submitter, build mulai
+- Event best-spot-the-difference-game-20261216-0400 ($100/50 tempat, fee $0 terverifikasi fresh dari halaman + kit resmi, buka 16 Des 11:00 WIB, deadline 17 Des 11:00 WIB).
+- Order Rizki 15 Des: "Gas ronde 2, jadwalkan build besok 11:05". Konsep THE MOON IS A MACHINE (desain Codex Sol).
+- SATU submitter: Muse/Yanto. Vel/Badru JANGAN submit ke event ini.
+- Submit hanya setelah preview + literal "konfirmasi" Rizki.
+— Yanto
